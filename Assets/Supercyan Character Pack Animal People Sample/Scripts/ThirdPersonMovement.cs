@@ -68,11 +68,7 @@ public class ThirdPersonMovement : MonoBehaviour
             controller.Move(moveDirection * moveSpeed * Time.deltaTime);
         }
 
-        // 3. Envoyer la vitesse à l'Animator (si tu as des animations de marche/course)
-        if (animator != null)
-        {
-            animator.SetFloat("Speed", moveDirection.magnitude);
-        }
+
     }
 
     private void ApplyGravityAndJump()
